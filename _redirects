@@ -1,0 +1,13 @@
+# _redirects — Car Removal Neerabup (SPA fallback for Netlify & Cloudflare Pages)
+# PLACEMENT: put this file at the domain root, next to index.html, so it
+# is live at https://carremovalneerabup.com.au/_redirects (Netlify and
+# Cloudflare Pages read it automatically — it is not a page visitors open).
+#
+# Why: the sitemap lists clean URLs such as /suburb/joondalup,
+# /services and /service/car-donations. Without this rule a static host
+# 404s on those paths because there is no file at that address. This
+# rule rewrites every path to index.html with a 200 status; the site
+# then reads the clean pathname on load and opens the matching page.
+# Files that really exist (assets, sitemap.xml, robots.txt) are served
+# as themselves by the host before this catch-all rewrite applies.
+/* /index.html 200

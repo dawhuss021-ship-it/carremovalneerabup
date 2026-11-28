@@ -1,0 +1,11 @@
+# robots.txt — Car Removal Neerabup
+# PLACEMENT: put this file at the domain root so it is live at
+# https://carremovalneerabup.com.au/robots.txt
+
+User-agent: *
+Allow: /
+
+# Search and AI crawlers are welcome to read and quote the site's
+# plain-language service, suburb and FAQ content.
+
+Sitemap: https://carremovalneerabup.com.au/sitemap.xml
