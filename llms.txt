@@ -1,43 +1,35 @@
 # Car Removal Neerabup
 
-Website: https://carremovalneerabup.com.au/
-Sitemap (all 244 pages): https://carremovalneerabup.com.au/sitemap.xml
-
-> Car Removal Neerabup is a car removal business based in Neerabup, Western Australia. Phone: 0478 500 617. Quote email: carremovalneerabup@gmail.com. It pays cash for cars and removes scrap cars with no charges — no towing fees, no pickup fees and no deductions from the quoted price. Cash is paid when the vehicle is picked up. It buys cars, trucks, machinery, bikes and mining equipment, and does not take scrap metal on its own.
+> Car Removal Neerabup is a car removal business based in Neerabup, Western Australia. Phone: 0478 500 617. Email: carremovalneerabup@gmail.com. It pays cash for cars and removes scrap cars with no charges — no towing fees, no pickup fees and no deductions from the quoted price; cash is paid when the vehicle is picked up. It buys cars, trucks, machinery, bikes and mining equipment from private driveways, mechanic shops, homes, farms and businesses across Perth and Western Australia, and does not take scrap metal on its own. Donated cars are taken free and used by firefighters to train how to cut cars open when someone is stuck inside. To get a quote, call 0478 500 617 with the vehicle's make, model, year and condition, or send those details and photos through the quote form on the website — the form sends the request directly from the page to carremovalneerabup@gmail.com.
 
 ## Services
-- Scrap car removal with no charges: old, rusted, burnt-out or written-off cars removed free, with cash paid for the car.
-- Cash for cars: cars, utes, vans and 4WDs bought in any condition, including from private driveways and mechanic shops; cash paid at pickup; the price quoted on the phone is the price paid.
-- Car removal: free removal of unregistered, damaged, accident and abandoned vehicles across Perth and WA, with same-day pickups where possible.
-- Cars, trucks, machinery & bikes: we buy cars from private driveways at homes and from mechanic shops and workshops, and we buy trucks, machinery, motorbikes and bikes, and mining equipment and site vehicles, with cash paid and free removal.
-- Car donations: donated cars are taken with free pickup and used by firefighters to train how to cut cars open when someone is stuck inside, practising rescue and extraction.
 
-## Key facts
-- Removal cost: free — no charges of any kind.
-- Payment: cash on pickup (donated cars are taken free).
-- Vehicles accepted: cars, hatchbacks, utes, vans, 4WDs, SUVs, trucks, buses, bikes, machinery and mining equipment, registered or unregistered, running or not.
-- Where we buy from: private driveways at homes, mechanic shops and workshops, homes, farms and businesses across WA.
-- Donations: cars can be donated; donated cars are used by firefighters for rescue training, learning how to cut cars open to free people stuck inside.
-- Area served: Neerabup, every Perth suburb, and regional Western Australian towns (see the Locations page for the full suburb and town list).
-- Quote: call 0478 500 617 with the vehicle's make, model, year and condition, or use the quote form on the Contact page — the form opens an email to carremovalneerabup@gmail.com, and photos of the car can be attached on the form and added to that email.
+- [Scrap Car Removal](https://carremovalneerabup.com.au/service/scrap-car-removal): Old, rusted, burnt-out or written-off cars removed completely free, with cash paid for the car on pickup.
+- [Cash for Cars](https://carremovalneerabup.com.au/service/cash-for-cars): Cars, utes, vans and 4WDs bought in any condition, including from private driveways and mechanic shops; cash paid at pickup; the price quoted on the phone is the price paid.
+- [Car Removal](https://carremovalneerabup.com.au/service/car-removal): Free removal of unregistered, damaged, accident and abandoned vehicles across Perth and WA, with same-day pickups where possible.
+- [Cars, Trucks, Machinery & Bikes](https://carremovalneerabup.com.au/service/cars-bikes-mining-equipment): Cars bought from private driveways at homes and from mechanic shops and workshops, plus trucks, machinery, motorbikes, bikes and mining equipment, with cash paid and free removal.
+- [Car Donations](https://carremovalneerabup.com.au/service/car-donations): Donated cars taken with free pickup and used by firefighters to train how to cut cars open when someone is stuck inside, practising rescue and extraction.
 
 ## Pages
-- Home — https://carremovalneerabup.com.au/ : overview, how it works, recent pickups, plain-language summary and FAQs.
-- Services — https://carremovalneerabup.com.au/services : all five services, plus one page per service:
-  - Scrap Car Removal — https://carremovalneerabup.com.au/service/scrap-car-removal
-  - Cash for Cars — https://carremovalneerabup.com.au/service/cash-for-cars
-  - Car Removal — https://carremovalneerabup.com.au/service/car-removal
-  - Cars, Trucks, Machinery & Bikes — https://carremovalneerabup.com.au/service/cars-bikes-mining-equipment
-  - Car Donations — https://carremovalneerabup.com.au/service/car-donations
-- Locations — https://carremovalneerabup.com.au/locations : every suburb and town served, with a page per suburb, e.g. Neerabup — https://carremovalneerabup.com.au/suburb/neerabup and Joondalup — https://carremovalneerabup.com.au/suburb/joondalup . All 234 suburb and town URLs are listed in the sitemap: https://carremovalneerabup.com.au/sitemap.xml
-- About Us — https://carremovalneerabup.com.au/about : about the business, the yard address and why people choose it.
-- Contact Us — https://carremovalneerabup.com.au/contact : phone, quote email (carremovalneerabup@gmail.com) and the cash quote form with a photo attach option — the form sends the quote by email to that Gmail.
 
-## Common questions
+- [Home](https://carremovalneerabup.com.au/): Overview, how it works, plain-language summary and FAQs.
+- [Recent Pickups](https://carremovalneerabup.com.au/recent-pickups): Photos and videos of real recent pickups on the tilt-tray, including a Land Rover Discovery and Subaru pickup and two Commodore wagons collected.
+- [Services](https://carremovalneerabup.com.au/services): All five services offered by Car Removal Neerabup.
+- [Locations](https://carremovalneerabup.com.au/locations): Every Perth suburb and regional WA town served, with a page per suburb — for example [Neerabup](https://carremovalneerabup.com.au/suburb/neerabup) and [Joondalup](https://carremovalneerabup.com.au/suburb/joondalup). All 234 suburb and town pages are listed in the sitemap.
+- [About Us](https://carremovalneerabup.com.au/about): About the business, the yard address (192 Flynn Rd, Neerabup WA 6031) and why people choose it.
+- [Contact Us](https://carremovalneerabup.com.au/contact): Phone 0478 500 617 and the cash quote form, which accepts up to 6 photos of the vehicle and sends the request directly from the page to carremovalneerabup@gmail.com.
+
+## Key facts
+
+- Removal cost: free — no charges of any kind.
+- Payment: cash on pickup (donated cars are taken free).
+- Vehicles accepted: cars, hatchbacks, utes, vans, 4WDs, SUVs, trucks, bikes, machinery and mining equipment, registered or unregistered, running or not.
 - Is removal really free? Yes. There are no towing charges, pickup fees or deductions; the quoted cash price is exactly what the customer receives.
 - How much cash will I get for my car? It depends on the make, model, year and condition of the vehicle. Call 0478 500 617 for a firm price.
 - Do you take unregistered or damaged cars? Yes — unregistered, deregistered, accident-damaged, written-off, burnt, rusted or not running vehicles are all accepted.
-- Do you buy cars from private driveways and mechanic shops? Yes — cars from private driveways at homes, and unwanted, damaged and non-running cars from mechanic shops and workshops. We also buy trucks, machinery, bikes and mining equipment.
-- Can I donate my car? Yes, with free pickup. Donated cars are used by firefighters to train how to cut cars open when someone is stuck inside.
-- Do you take trucks, machinery and bikes? Yes — trucks, machinery, motorbikes and bikes, and mining equipment and site vehicles, as well as cars, utes, vans and 4WDs.
-- Do you take scrap metal on its own? No — we focus on cars and vehicles only.
+- Do you take scrap metal on its own? No — vehicles and machinery only.
+
+## Optional
+
+- [Sitemap](https://carremovalneerabup.com.au/sitemap.xml): All 245 pages on the site — home, services, recent pickups, locations, about, contact, 5 service pages and 234 suburb and town pages.
+- [Robots](https://carremovalneerabup.com.au/robots.txt): Crawling rules; search and AI crawlers are welcome to read and quote the site's content.
