@@ -61,8 +61,8 @@
       "destination": "/index.html"
     },
     {
-      "source": "/privacy",
-      "destination": "/privacy.html"
+      "source": "/privacy-policy",
+      "destination": "/index.html"
     },
     {
       "source": "/recent-pickups",
