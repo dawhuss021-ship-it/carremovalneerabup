@@ -1,5 +1,1061 @@
 {
   "rewrites": [
-    { "source": "/(.*)", "destination": "/index.html" }
+    {
+      "source": "/about",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/blog/scrap-car-value-perth",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/blog/unregistered-car-wa",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/cash-for-ford",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/cash-for-holden",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/cash-for-honda",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/cash-for-hyundai",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/cash-for-kia",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/cash-for-mazda",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/cash-for-mitsubishi",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/cash-for-nissan",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/cash-for-subaru",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/cash-for-toyota",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/locations",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/recent-pickups",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/service/car-donations",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/service/car-removal",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/service/cars-bikes-mining-equipment",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/service/cash-for-cars",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/service/scrap-car-removal",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/services",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/albany",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/alexander-heights",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/alkimos",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/applecross",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/armadale",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/ascot",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/ashby",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/ashfield",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/atwell",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/aubin-grove",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/australind",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/aveley",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/balcatta",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/baldivis",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/banksia-grove",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/bassendean",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/bayswater",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/beckenham",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/bedford",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/beechboro",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/beldon",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/bellevue",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/belmont",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/bertram",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/bibra-lake",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/bicton",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/bindoon",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/booragoon",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/boulder",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/broome",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/bull-creek",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/bullsbrook",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/bunbury",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/burns-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/busselton",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/butler",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/byford",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/camillo",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/canning-vale",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/cannington",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/carabooda",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/carine",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/carnarvon",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/carramar",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/caversham",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/cervantes",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/champion-lakes",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/claremont",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/clarkson",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/cloverdale",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/cockburn-central",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/collie",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/como",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/connolly",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/cooloongup",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/cottesloe",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/craigie",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/currambine",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/dampier",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/darch",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/dawesville",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/denmark",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/derby",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/dianella",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/dongara",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/doubleview",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/duncraig",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/dunsborough",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/east-cannington",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/east-fremantle",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/east-perth",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/eaton",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/edgewater",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/eglinton",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/ellenbrook",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/erskine",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/esperance",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/exmouth",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/falcon",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/ferndale",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/forrestdale",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/forrestfield",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/fremantle",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/geraldton",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/gingin",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/girrawheen",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/gnangara",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/golden-bay",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/gosnells",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/greenwood",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/guildford",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/halls-head",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/hamersley",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/hamilton-hill",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/harrisdale",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/heathridge",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/helena-valley",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/henley-brook",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/high-wycombe",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/hillarys",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/hillman",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/hilton",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/hocking",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/huntingdale",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/iluka",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/inglewood",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/innaloo",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/jandabup",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/jandakot",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/jarrahdale",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/jindalee",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/joondalup",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/jurien-bay",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/kalamunda",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/kalgoorlie",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/kallaroo",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/kardinya",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/karratha",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/karrinyup",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/katanning",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/kelmscott",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/kenwick",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/kewdale",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/kiara",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/kingsley",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/kinross",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/koondoola",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/kununurra",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/kwinana",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/lancelin",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/landsdale",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/langford",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/leda",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/leederville",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/leeming",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/lesmurdie",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/lockridge",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/lynwood",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/maddington",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/madeley",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/mandurah",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/manjimup",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/marangaroo",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/margaret-river",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/mariginiup",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/marmion",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/maylands",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/medina",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/melville",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/merredin",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/merriwa",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/midland",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/midvale",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/mindarie",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/morley",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/mosman-park",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/mount-lawley",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/mount-pleasant",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/mullaloo",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/mundaring",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/murdoch",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/narrogin",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/nedlands",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/neerabup",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/newman",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/noranda",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/north-beach",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/north-perth",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/northam",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/northampton",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/northbridge",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/ocean-reef",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/oconnor",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/onslow",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/orelia",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/osborne-park",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/padbury",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/palmyra",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/parkwood",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/pearsall",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/peron",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/perth-cbd",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/piara-waters",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/pinjar",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/pinjarra",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/port-hedland",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/port-kennedy",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/queens-park",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/quinns-rocks",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/redcliffe",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/ridgewood",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/riverton",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/rockingham",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/roleystone",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/safety-bay",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/scarborough",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/secret-harbour",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/serpentine",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/seville-grove",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/shelley",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/shoalwater",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/sorrento",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/south-fremantle",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/south-hedland",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/south-perth",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/southern-river",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/spearwood",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/stirling",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/subiaco",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/success",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/swan-view",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/tapping",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/the-vines",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/thornlie",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/tom-price",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/toodyay",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/trigg",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/two-rocks",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/upper-swan",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/victoria-park",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/waikiki",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/wanneroo",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/warnbro",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/waroona",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/warwick",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/watermans-bay",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/wellard",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/welshpool",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/west-perth",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/west-swan",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/willetton",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/woodvale",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/yanchep",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/suburb/york",
+      "destination": "/index.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
+    },
+    {
+      "source": "/(sitemap.xml|robots.txt|llms.txt|manifest.webmanifest|agent-card.json)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    }
   ]
 }

@@ -10,6 +10,24 @@
 - [Cars, Trucks, Machinery & Bikes](https://carremovalneerabup.com.au/service/cars-bikes-mining-equipment): Cars bought from private driveways at homes and from mechanic shops and workshops, plus trucks, machinery, motorbikes, bikes and mining equipment, with cash paid and free removal.
 - [Car Donations](https://carremovalneerabup.com.au/service/car-donations): Donated cars taken with free pickup and used by firefighters to train how to cut cars open when someone is stuck inside, practising rescue and extraction.
 
+## Cash for cars by make
+
+- [Cash for Toyota](https://carremovalneerabup.com.au/cash-for-toyota): Corolla, Camry, Hilux, LandCruiser, Prado, RAV4 and more, bought in any condition with free pickup.
+- [Cash for Holden](https://carremovalneerabup.com.au/cash-for-holden): Commodore, Cruze, Colorado, Astra and more, bought in any condition with free pickup.
+- [Cash for Ford](https://carremovalneerabup.com.au/cash-for-ford): Falcon, Ranger, Territory, Focus and more, bought in any condition with free pickup.
+- [Cash for Mazda](https://carremovalneerabup.com.au/cash-for-mazda): Mazda3, Mazda6, CX-5, BT-50 and more, bought in any condition with free pickup.
+- [Cash for Nissan](https://carremovalneerabup.com.au/cash-for-nissan): Navara, Patrol, X-Trail, Pathfinder and more, bought in any condition with free pickup.
+- [Cash for Hyundai](https://carremovalneerabup.com.au/cash-for-hyundai): i30, Accent, Elantra, Tucson and more, bought in any condition with free pickup.
+- [Cash for Mitsubishi](https://carremovalneerabup.com.au/cash-for-mitsubishi): Lancer, Pajero, Triton, Outlander and more, bought in any condition with free pickup.
+- [Cash for Honda](https://carremovalneerabup.com.au/cash-for-honda): Civic, Accord, CR-V, Jazz and more, bought in any condition with free pickup.
+- [Cash for Subaru](https://carremovalneerabup.com.au/cash-for-subaru): Forester, Outback, Impreza, Liberty and more, bought in any condition with free pickup.
+- [Cash for Kia](https://carremovalneerabup.com.au/cash-for-kia): Cerato, Rio, Sportage, Sorento and more, bought in any condition with free pickup.
+
+## Blog
+
+- [What to do with an unregistered car in WA](https://carremovalneerabup.com.au/blog/unregistered-car-wa): An unregistered car cannot be driven on public roads in WA — the options are re-registering it, selling it privately, or selling it for scrap or removal. Car Removal Neerabup buys unregistered cars in any condition with free pickup across Perth and WA and no charges; what to have handy (proof of ownership and ID, rego papers if available) and how the pickup works.
+- [How much is a scrap car worth in Perth?](https://carremovalneerabup.com.au/blog/scrap-car-value-perth): A scrap car's value depends on its make, model, age, size and weight, condition and whether its parts are reusable — bigger 4WDs and utes are generally worth more than small hatchbacks. Free quotes over the phone with no obligation; no specific prices are stated because every car is priced on its own details.
+
 ## Pages
 
 - [Home](https://carremovalneerabup.com.au/): Overview, how it works, plain-language summary and FAQs.
@@ -17,7 +35,7 @@
 - [Services](https://carremovalneerabup.com.au/services): All five services offered by Car Removal Neerabup.
 - [Locations](https://carremovalneerabup.com.au/locations): Every Perth suburb and regional WA town served, with a page per suburb — for example [Neerabup](https://carremovalneerabup.com.au/suburb/neerabup) and [Joondalup](https://carremovalneerabup.com.au/suburb/joondalup). All 234 suburb and town pages are listed in the sitemap.
 - [About Us](https://carremovalneerabup.com.au/about): About the business, the yard address (192 Flynn Rd, Neerabup WA 6031) and why people choose it.
-- [Contact Us](https://carremovalneerabup.com.au/contact): Phone 0478 500 617 and the cash quote form, which accepts up to 6 photos of the vehicle and sends the request directly from the page to carremovalneerabup@gmail.com.
+- [Contact Us](https://carremovalneerabup.com.au/contact): Phone 0478 500 617 and the cash quote form, which sends the request directly from the page to carremovalneerabup@gmail.com. The form has no photo upload — photos of the vehicle can be called or texted to 0478 500 617 after sending the form.
 
 ## Key facts
 
@@ -31,5 +49,5 @@
 
 ## Optional
 
-- [Sitemap](https://carremovalneerabup.com.au/sitemap.xml): All 245 pages on the site — home, services, recent pickups, locations, about, contact, 5 service pages and 234 suburb and town pages.
+- [Sitemap](https://carremovalneerabup.com.au/sitemap.xml): All 257 pages on the site — home, services, recent pickups, locations, about, contact, 5 service pages, 10 cash-for-cars-by-make pages, 2 blog posts and 234 suburb and town pages.
 - [Robots](https://carremovalneerabup.com.au/robots.txt): Crawling rules; search and AI crawlers are welcome to read and quote the site's content.
