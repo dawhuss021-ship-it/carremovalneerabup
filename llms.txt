@@ -1,6 +1,6 @@
 # Car Removal Neerabup
 
-> Car Removal Neerabup is a car removal business based in Neerabup, Western Australia. Phone: 0478 500 617. Email: carremovalneerabup@gmail.com. It pays cash for cars and removes scrap cars with no charges — no towing fees, no pickup fees and no deductions from the quoted price; cash is paid when the vehicle is picked up. It buys cars, trucks, machinery, bikes and mining equipment from private driveways, mechanic shops, homes, farms and businesses across Perth and Western Australia, and does not take scrap metal on its own. Donated cars are taken free and used by firefighters to train how to cut cars open when someone is stuck inside. To get a quote, call 0478 500 617 with the vehicle's make, model, year and condition, or send those details and photos through the quote form on the website — the form sends the request directly from the page to carremovalneerabup@gmail.com.
+> Car Removal Neerabup is a car removal business based in Neerabup, Western Australia. Phone: 0478 500 617. Email: carremovalneerabup@gmail.com. It pays cash for cars and removes scrap cars with no charges — no towing fees, no pickup fees and no deductions from the quoted price; cash is paid when the vehicle is picked up. It buys cars, trucks, machinery, bikes and mining equipment from private driveways, mechanic shops, homes, farms and businesses across Perth and Western Australia, and does not take scrap metal on its own. Donated cars are taken free and used by firefighters to train how to cut cars open when someone is stuck inside. To get a quote, call 0478 500 617 with the vehicle's make, model, year and condition, or send those details and photos through the quote form on the website — the form sends the request by email to carremovalneerabup@gmail.com (delivered through the Formspree form service).
 
 ## Services
 
@@ -49,5 +49,6 @@
 
 ## Optional
 
-- [Sitemap](https://carremovalneerabup.com.au/sitemap.xml): All 257 pages on the site — home, services, recent pickups, locations, about, contact, 5 service pages, 10 cash-for-cars-by-make pages, 2 blog posts and 234 suburb and town pages.
+- [Sitemap](https://carremovalneerabup.com.au/sitemap.xml): All 258 pages on the site — home, services, recent pickups, locations, about, contact, 5 service pages, 10 cash-for-cars-by-make pages, 2 blog posts and 234 suburb and town pages.
 - [Robots](https://carremovalneerabup.com.au/robots.txt): Crawling rules; search and AI crawlers are welcome to read and quote the site's content.
+- [Privacy Policy](https://carremovalneerabup.com.au/privacy): How details sent through the quote form or by phone are collected and used.
