@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Car Removal Neerabup sitemap: 258 pages (home, services, recent pickups, locations, about, contact, privacy policy, 5 service pages, 10 cash-for-cars-by-make pages, 2 blog posts and 234 suburb and town pages).
+<!-- Car Removal Neerabup sitemap: 259 pages (home, services, recent pickups, locations, about, contact, privacy policy, 5 service pages, 10 cash-for-cars-by-make pages, 3 blog posts and 234 suburb and town pages).
      Domain: carremovalneerabup.com.au — every URL below is a full, real URL on that domain.
      PLACEMENT: put this file at the domain root so it is live at https://carremovalneerabup.com.au/sitemap.xml ,
      then submit that address in Google Search Console and Bing Webmaster Tools. -->
@@ -28,6 +28,7 @@
   <url><loc>https://carremovalneerabup.com.au/cash-for-kia</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://carremovalneerabup.com.au/blog/unregistered-car-wa</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://carremovalneerabup.com.au/blog/scrap-car-value-perth</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://carremovalneerabup.com.au/blog/selling-car-without-roadworthy-wa</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://carremovalneerabup.com.au/suburb/neerabup</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://carremovalneerabup.com.au/suburb/wanneroo</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://carremovalneerabup.com.au/suburb/joondalup</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>

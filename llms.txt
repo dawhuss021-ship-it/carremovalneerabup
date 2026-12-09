@@ -27,6 +27,7 @@
 
 - [What to do with an unregistered car in WA](https://carremovalneerabup.com.au/blog/unregistered-car-wa): An unregistered car cannot be driven on public roads in WA — the options are re-registering it, selling it privately, or selling it for scrap or removal. Car Removal Neerabup buys unregistered cars in any condition with free pickup across Perth and WA and no charges; what to have handy (proof of ownership and ID, rego papers if available) and how the pickup works.
 - [How much is a scrap car worth in Perth?](https://carremovalneerabup.com.au/blog/scrap-car-value-perth): A scrap car's value depends on its make, model, age, size and weight, condition and whether its parts are reusable — bigger 4WDs and utes are generally worth more than small hatchbacks. Free quotes over the phone with no obligation; no specific prices are stated because every car is priced on its own details.
+- [Can you sell a car without a roadworthy in WA?](https://carremovalneerabup.com.au/blog/selling-car-without-roadworthy-wa): WA has no roadworthy certificate for private car sales — a registered car can be sold as-is with no inspection. An inspection is only needed to re-license an unregistered or defected car, clear a defect notice, license a repaired write-off or an interstate car, or approve modifications. Transfer paperwork still applies (seller notifies the Department of Transport within 7 days, buyer within 14 days). Car Removal Neerabup buys cars with no roadworthy, inspection or rego in any condition, with cash on pickup and free removal across Perth and WA.
 
 ## Pages
 
@@ -50,5 +51,5 @@
 
 ## Optional
 
-- [Sitemap](https://carremovalneerabup.com.au/sitemap.xml): All 258 pages on the site — home, services, recent pickups, locations, about, contact, privacy policy, 5 service pages, 10 cash-for-cars-by-make pages, 2 blog posts and 234 suburb and town pages.
+- [Sitemap](https://carremovalneerabup.com.au/sitemap.xml): All 259 pages on the site — home, services, recent pickups, locations, about, contact, privacy policy, 5 service pages, 10 cash-for-cars-by-make pages, 3 blog posts and 234 suburb and town pages.
 - [Robots](https://carremovalneerabup.com.au/robots.txt): Crawling rules; search and AI crawlers are welcome to read and quote the site's content.
