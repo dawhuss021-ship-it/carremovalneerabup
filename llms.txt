@@ -55,3 +55,5 @@
 
 - [Sitemap](https://carremovalneerabup.com.au/sitemap.xml): All 266 pages on the site — home, services, recent pickups, locations, about, contact, privacy policy, 5 service pages, 10 cash-for-cars-by-make pages, 10 blog posts and 234 suburb and town pages.
 - [Robots](https://carremovalneerabup.com.au/robots.txt): Crawling rules; search and AI crawlers are welcome to read and quote the site's content.
+
+- [Selling dead machinery, a truck or mining equipment in Perth’s far north](https://carremovalneerabup.com.au/blog/sell-dead-machinery-truck-mining-equipment-perth-north): photos and details for a proper cash quote.
